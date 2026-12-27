@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    line-height: 1.7;
+}
+
+header {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+nav {
+    background: #e6a23c;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #142d4e;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 35px 15px;
+    background: #e4edf5;
+}
+
+.hero img {
+    width: 200px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+section {
+    padding: 35px 10%;
+    margin: 15px auto;
+}
+
+section h2 {
+    color: #142d4e;
+    margin-bottom: 15px;
+}
+
+#achievements {
+    background: #fff0d9;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+blockquote {
+    background: #142d4e;
+    color: white;
+    padding: 25px;
+    border-left: 6px solid #e6a23c;
+    font-size: 20px;
+    font-style: italic;
+}
+
+footer {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 25px 6%;
+    }
+}
